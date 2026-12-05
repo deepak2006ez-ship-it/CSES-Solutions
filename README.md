@@ -8,7 +8,7 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 39**
+**Total solved: 40**
 
 ## Codeforces
 
@@ -36,11 +36,11 @@ Solutions organized by primary topic folder.
 
 Solutions from the CSES Problem Set, organized by section.
 
-**Solved: 38**
+**Solved: 39**
 
 | Section | Solved |
 | --- | --- |
-| [dynamic-programming](./cses/dynamic-programming) | 4 |
+| [dynamic-programming](./cses/dynamic-programming) | 5 |
 | [introductory-problems](./cses/introductory-problems) | 5 |
 | [sliding-window-problems](./cses/sliding-window-problems) | 5 |
 | [sorting-and-searching](./cses/sorting-and-searching) | 24 |
